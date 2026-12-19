@@ -9,4 +9,4 @@ Month 1/9 – Networking fundamentals
 - TryHackMe: Pre Security 🔄
 
 ## 📫 Contact
-<Email hoặc LinkedIn>
+<tintranhuong@gmail.com>
